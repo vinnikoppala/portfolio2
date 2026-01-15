@@ -1,0 +1,74 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Section container */
+.sec1 {
+    background-color: #1f2937;
+    padding: 30px 40px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Title */
+.sectitle {
+    text-align: center;
+    color: #f9fafb;
+    margin-bottom: 20px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* Remove default list style */
+.unli {
+    list-style: none;
+}
+
+/* List item styling */
+.unlist {
+    background-color: #374151;
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.unlist:hover {
+    background-color: #2563eb;
+    transform: translateX(5px);
+}
+
+/* Anchor styling */
+.unlist a {
+    display: block;
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .sec1 {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .sectitle {
+        font-size: 20px;
+    }
+}
